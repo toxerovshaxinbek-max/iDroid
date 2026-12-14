@@ -1,4 +1,4 @@
-<p align="center">
+sha256:3efc60c073416c7b2c94468dd976b61822ce7494e96ad98542eaa8526798588c<p align="center">
   <img src="assets/idroid-logo.svg" alt="iDroid" width="96" height="96">
 </p>
 
